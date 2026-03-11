@@ -1,0 +1,372 @@
+@import url('https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    font-family: 'Bai Jamjuree', sans-serif;
+}
+
+body {
+    font-size: 18px;
+}
+
+
+/* Header */
+header {
+    width: 100%;
+    background: url("../images/bg-header-desktop.png") top / contain no-repeat;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2ch;
+    padding: 15ch ;
+}
+
+header h1 {
+    margin-top: 2ch;
+    font-weight: 600;
+    font-size: 2.5rem;
+    color: hsl(210, 10%, 33%);
+}
+
+.download-links {
+    display: flex;
+    list-style: none;
+    gap: 1.5ch;
+}
+
+.download-links li a{
+    font-weight: 600;
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    padding: 0.8em 2em;
+    border-radius: 100px;
+    margin-top: 2ch;
+    cursor: pointer;
+    transition: background-color 0.2s ease-in-out, 
+                box-shadow 0.2s ease-in-out, 
+                transform 0.1s ease-in-out;
+}
+
+/* box-shadow: [X] [Y] [Flou] [Étendue] [Couleur]; */
+.download-links li .btn-ios {
+    background-color: hsl(171, 66%, 44%);
+    box-shadow: 0 4px 0 hsl(171, 66%, 35%);
+}
+
+.download-links li .btn-mac {
+    background-color: hsl(233, 100%, 69%);
+    box-shadow: 0 4px 0 hsl(233, 66%, 59%);
+}
+
+.download-links .btn-ios:hover {
+    background-color: hsl(171, 66%, 55%);
+    box-shadow: 0 8px 15px hsla(171, 66%, 44%, 0.4);
+}
+
+.download-links .btn-mac:hover {
+    background-color: hsl(233, 100%, 75%);
+    box-shadow: 0 8px 15px hsla(233, 100%, 69%, 0.4);
+}
+
+.download-links li a:active {
+    transform: translateY(2px);
+}
+
+/* Main */
+main {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5ch;
+}
+
+/* Features section */
+.features {
+    gap: 5ch;
+}
+
+.features .features-content {
+    display: flex;
+    justify-content: flex-start;
+    /* align-items: center; */
+    width: 100%;
+    gap: 4ch;
+}
+
+.features .features-image {
+    transform: translateX(-2vw);
+}
+
+.features .features-image img{
+    width: 100%;
+}
+
+.features-list {
+    padding-top: 5ch;
+}
+
+.features-list .left {
+    text-align: left;
+    margin-bottom: 5ch;
+    max-inline-size: 35ch;
+}
+
+/* Access */
+.access p {
+    margin-bottom: 5ch;
+}
+
+/* Worflow */
+.workflow-card-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    width: 100%;
+    max-width: 75vw;
+    margin-top: 7ch;
+    align-items: stretch;
+    gap: 3ch;
+    margin-bottom: 3ch;
+}
+
+.workflow-card-container .workflow-card {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: flex-start;
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+.workflow-card p {
+    max-width: 100%;
+    max-inline-size: 32ch;
+}
+
+.workflow-card .card-h3 {
+    text-align: center;
+    width: 100%;
+}
+
+.workflow-card img {
+    margin-bottom: 3ch;
+    width: 2.75rem;
+}
+
+/* logos */
+.logos {
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    gap: 10ch;
+    margin-bottom: 10ch;
+}
+
+.logos img {
+    width: 10rem;
+}
+
+/* download */
+/* Button css is on the header on donwload links class */
+.download {
+    margin-bottom: 20ch;
+}
+
+.download p {
+    margin-bottom: 3ch;
+}
+
+/* footer */
+footer {
+    background-color: #F5F6F8;
+    padding: 3rem 10rem;
+}
+
+.footer-container {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.footer-links {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap:  2ch;
+    align-content: flex-start;
+    justify-items: start;
+}
+
+.footer-container a {
+    text-decoration: none;
+    color: hsl(210, 10%, 33%);
+    transition: color 0.3s ease;
+}
+
+.footer-socials {
+    display: flex;
+    gap: 1.75ch;
+}
+
+.footer-socials img {
+    transition: filter 0.3s ease; 
+    cursor: pointer;
+}
+
+.footer-container a:hover {
+    color: hsl(171, 66%, 44%);
+}
+
+.footer-socials a:hover img {
+    /* color: hsl(171, 66%, 44%); */
+    /* God bless LLMS for this */
+    filter: invert(56%) sepia(90%) saturate(415%) hue-rotate(125deg) brightness(96%) contrast(89%);
+}
+
+.footer-container a:active {
+    transform: scale(0.9); /* Petit effet de clic */
+}
+
+/* Globals */
+section {
+    width: 100%;
+}
+
+h2 {
+    color: hsl(210, 10%, 33%);
+    font-weight: 600;
+    font-size: 2.3rem;
+    text-align: center;
+    margin-bottom: 1ch;
+}
+
+h3 {
+    color: hsl(210, 10%, 33%);
+    font-weight: 600;
+    font-size: 1.5rem;
+    margin-bottom: 1ch;
+}
+
+p {
+    max-width: 55ch;
+    text-align: center;
+    color: hsl(201, 11%, 66%);
+    font-weight: 400;
+    line-height: 1.6;
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    align-items: center;
+}
+
+
+@media (max-width: 768px) {
+
+    * {
+        text-align: center;
+    }
+
+    header {
+        padding: 10ch 2ch;
+        background: url("../images/bg-header-mobile.png") top / contain no-repeat;
+    }
+
+    header h1 {
+        font-size: 2.4rem;
+    }
+
+    .features .features-content {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .features .features-image {
+        transform: translateX(0);
+        width: 85%;
+    }
+
+    .features .features-list {
+        padding-top: 0;
+    }
+
+    .features .features-list p {
+        text-align: center;
+    }
+
+    .access img {
+        width: 100%;
+    }
+
+    .workflow-card-container {
+        grid-template-columns: 1fr;
+    }
+
+    .logos {
+        flex-direction: column;
+        gap: 6ch;
+    }
+
+    .download-links {
+        flex-direction: column;
+        width: 100%;
+        padding: 0 2ch;
+    }
+
+    .download-links li, 
+    .download-links li a {
+        width: 100%;
+        text-align: center;
+    }
+
+    footer {
+        
+    }
+
+    footer img {
+        width: 5rem;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        gap: 4ch;
+    }
+
+    .footer-links {
+        grid-template-columns: 1fr;
+        align-items: center;
+        text-align: center;
+        justify-items: center;
+    }
+
+    .footer-links a {
+        white-space: nowrap;
+    }
+
+
+
+    p {
+        font-size: 1.2rem;
+        padding: 0 1.5ch;
+        text-align: center;
+    }
+
+    .footer-socials {
+        gap: 5ch;
+    }
+
+    .footer-socials img {
+        width: 2rem;
+    }
+}
